@@ -10,7 +10,7 @@ ENTRY = (
     "One kilo of pizza, 120 grams of protein, zero compromise: a Greek-yoghurt "
     "and egg-white dough, low-fat mozzarella and chicken-breast topping, baked "
     "on a tray until the crust is crisp and the cheese bubbles. It eats like a "
-    "proper pizza because it is one \u2014 four fat slices, and gym-day dinner is sorted."
+    "proper pizza because it is one \u2014 four fat slices, 30 g of protein each, and gym-day dinner is sorted."
 )
 MAX_CHARS = 600
 
